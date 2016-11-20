@@ -1,1 +1,1 @@
-Welcome to the Example wiki!
+wiki adding to to the project2
